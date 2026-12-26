@@ -4,6 +4,8 @@ movies = [
     {"title": "Dangal", "rating": 8.4, "year":2016},
     {"title": "3 idiots", "rating": 8.4, "year":2009},
     {"title": "Coco", "rating": 8.4, "year":2017},
+    {"title": "Jawan", "rating": 8.7, "year":2023}
+    
 ]
 
 def average_rating(items):
